@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+
+let metalBands = ['Iron Maiden', 'Metallica', 'Black Sabbath','Gojira','ParkWay Drive'];
+
+//döngüler, foreach, map, for
+
+metalBands.map(getMetalBand)
+
+var getMetalBand = function (item) {
+    console.log(item);
+}
+
+function calcNumber(x,y,calcNumberZ) {
+ 
+    var result = (x+y) * 5;
+    calcNumberZ(result);
+}
+
+calcNumberZ(5,5,getNumber);
+
+
+</script>
+</html>
